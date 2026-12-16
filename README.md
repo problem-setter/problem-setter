@@ -22,7 +22,9 @@ I build campus websites and tinker with IoT devices. I’m currently working on 
 
 I also love seeing code do something in the physical world. That’s what drew me to projects like my smart door lock prototype and the smart agriculture system I’m working on now.
 
-<hr>
+<p align="center">
+  <img src="./assets/readme/divider-sprout.svg" width="100%" alt="">
+</p>
 
 ### <img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp; Projects in progress
 
@@ -33,15 +35,17 @@ I also love seeing code do something in the physical world. That’s what drew m
 
 | Project | What I’m building |
 | :--- | :--- |
-| **HMIF Cerasus** | Landing page |
-| **Luco** | Informatics chatbot model |
-| **Informatics Academic Center** | Academic information website |
-| **UPC** | Website |
-| **HMIF** | Website and companion app |
-| **Smart personal assistant** | IoT device for everyday tasks |
-| **Smart agriculture** | IoT system for farming |
+| **HMIF Cerasus** | A landing page that introduces HMIF Cerasus, the people behind it, and their programs in a single scroll. |
+| **Luco** | A chatbot that helps Informatics students find academic information by asking questions in their own words. |
+| **Informatics Academic Center** | A campus website where students can look up academic guides and announcements without searching across multiple channels. |
+| **UPC** | A website that introduces UPC and helps visitors discover its activities and learn how to get involved. |
+| **HMIF** | A website to introduce the Informatics student association and a companion app to help students keep up with its events. |
+| **Smart personal assistant** | An IoT assistant for everyday tasks. I’m exploring how a single command could control several connected devices at home. |
+| **Smart agriculture** | An IoT system for monitoring growing conditions. One possible use is helping growers decide when to water based on soil moisture. |
 
-<hr>
+<p align="center">
+  <img src="./assets/readme/divider-branch.svg" width="100%" alt="">
+</p>
 
 ### <img src="./assets/readme/folder.svg" width="24" align="middle" alt=""> &nbsp; Public projects
 
@@ -56,7 +60,9 @@ I also love seeing code do something in the physical world. That’s what drew m
 </p>
 <!-- public-projects:end -->
 
-<hr>
+<p align="center">
+  <img src="./assets/readme/divider-chip.svg" width="100%" alt="">
+</p>
 
 ### <img src="./assets/stack.svg" width="24" align="middle" alt=""> &nbsp; Tech stack
 
@@ -76,7 +82,9 @@ Select a key to browse my public repositories by language.
   <a href="https://github.com/problem-setter?tab=repositories&amp;language=css"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/key-css.svg"><img src="./assets/key-css.svg" width="78" alt="CSS3"></picture></a>
 </p>
 
-<hr>
+<p align="center">
+  <img src="./assets/readme/divider-moon.svg" width="100%" alt="">
+</p>
 
 <p align="center">
   <em>“Build something small enough to finish and useful enough to keep improving.”</em>
