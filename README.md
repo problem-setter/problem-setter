@@ -1,33 +1,88 @@
-# 💫 About Me:
-🚧️ I'm currently working on HMIF Cerasus Landing Page Website and Luco Informatics Chatbot Model.
-<br>
-🌱️ I'm currently learning Backend Development, Machine Learning, Cyber Security, and Go programming language.
-<br> 
-🤔️ I'm interested in Cyber Security and Machine Learning.
-<br>
-📄️ My ongoing projects:
-- Informatics Academic Center Website
-- UPC Website
-- HMIF Page Website & Application
-- IoT Smart Personal Assistant
-- IoT Smart Agriculture
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-shift.png">
+  <img src="./assets/night-shift.gif" width="100%" alt="Edwin Hermili (@problem-setter) — a pixel cat watches over a rooftop terminal under the full moon.">
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edwinhermili) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edwin-hermili-59901b330) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:edwinhermili@gmail.com) ![](https://komarev.com/ghpvc/?username=problem-setter)
+<p align="center">
+  <a href="https://github.com/problem-setter?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories"></a>
+  <a href="https://github.com/search?q=author%3Aproblem-setter&amp;type=commits"><img src="./assets/commits.svg" alt="Public commits on GitHub"></a>
+  <a href="https://linkedin.com/in/edwin-hermili-59901b330"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://instagram.com/edwinhermili"><img src="./assets/instagram.svg" alt="Instagram"></a>
+  <a href="mailto:edwinhermili@gmail.com"><img src="./assets/email.svg" alt="Email Edwin at edwinhermili@gmail.com"></a>
+</p>
 
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+I’m **Edwin**, an Informatics student. I build campus websites and tinker with IoT devices.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=problem-setter&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com/?user=problem-setter&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=problem-setter&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I’m learning **Go** for backend development and exploring **machine learning** and **cybersecurity**.
 
-## 🏆 GitHub Trophies
-![](https://github-trophies.vercel.app/?username=problem-setter&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+### <img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp; Now building
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=problem-setter&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="./assets/cerasus.svg" width="370" alt="HMIF Cerasus — Landing page">
+  <img src="./assets/luco.svg" width="370" alt="Luco — Informatics chatbot model">
+</p>
+
+<details>
+<summary><code>ls -a</code> &nbsp; 5 more projects in progress</summary>
+
+**Websites & apps**
+
+- Informatics Academic Center website
+- UPC website
+- HMIF website and app
+
+**Internet of Things**
+
+- Smart personal assistant
+- Smart agriculture system
+
+</details>
+
+### <img src="./assets/stack.svg" width="24" align="middle" alt=""> &nbsp; Tech stack
+
+Select a key to browse my public repositories by language.
+
+<p align="center">
+  <a href="https://github.com/problem-setter?tab=repositories&amp;language=go"><img src="./assets/key-go.svg" width="78" alt="Go"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=python"><img src="./assets/key-python.svg" width="78" alt="Python"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=php"><img src="./assets/key-php.svg" width="78" alt="PHP"></a>
+  <a href="https://github.com/problem-setter?tab=repositories&amp;language=c"><img src="./assets/key-c.svg" width="78" alt="C"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=c%2B%2B"><img src="./assets/key-cpp.svg" width="78" alt="C++"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=java"><img src="./assets/key-java.svg" width="78" alt="Java"></a>
+  <a href="https://github.com/problem-setter?tab=repositories&amp;language=javascript"><img src="./assets/key-javascript.svg" width="78" alt="JavaScript"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=html"><img src="./assets/key-html.svg" width="78" alt="HTML5"></a>&nbsp;<a href="https://github.com/problem-setter?tab=repositories&amp;language=css"><img src="./assets/key-css.svg" width="78" alt="CSS3"></a>
+</p>
 
 ---
+
+<details>
+<summary><code>./cat.sh</code> &nbsp; Play a tiny terminal game</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/keyboard-cat.png">
+  <img src="./assets/keyboard-cat.gif" width="348" alt="The rooftop cat naps on a keyboard, twitching its tail.">
+</picture>
+
+I need my keyboard back. How do you convince the cat to move?
+
+<details>
+<summary>Try <code>sudo shoo</code></summary>
+
+`Permission denied.` The cat is root.
+
+</details>
+
+<details>
+<summary>Offer a fish</summary>
+
+The fish disappears. The cat stays.
+
+</details>
+
+<details>
+<summary>Open a cardboard box</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cat-in-box.png">
+  <img src="./assets/cat-in-box.gif" width="348" alt="The cat settles into the box. Two pixel hearts float overhead.">
+</picture>
+
+**Keyboard unlocked.** The cat has a new favorite spot.
+
+</details>
+</details>

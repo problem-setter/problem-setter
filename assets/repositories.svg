@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="36" viewBox="0 0 103 36" role="img" aria-label="Repos" >
+<title>Repos</title>
+<path fill="#535353" d="M4 0h95v2h2v2h2v28h-2v2h-2v2h-95v-2h-2v-2h-2v-28h2v-2h2z"/><path fill="#111" d="M5 1h93v2h2v2h2v26h-2v2h-2v2h-93v-2h-2v-2h-2v-26h2v-2h2z"/><g transform="translate(11 13) scale(1)" shape-rendering="crispEdges"><path fill="#f5f5f5" d="M1 0h5v1h-5zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM7 2h6v1h-6zM0 3h1v1h-1zM13 3h1v1h-1zM0 4h14v1h-14zM0 5h1v1h-1zM13 5h1v1h-1zM0 6h1v1h-1zM13 6h1v1h-1zM0 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM13 8h1v1h-1zM0 9h1v1h-1zM13 9h1v1h-1zM1 10h12v1h-12z"/></g>
+<text x="33" y="23" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#f5f5f5" text-anchor="start">Repos</text>
+<g transform="translate(85 12) scale(1)" shape-rendering="crispEdges"><path fill="#949494" d="M2 0h5v1h-5zM5 1h2v1h-2zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1z"/></g>
+
+</svg>
