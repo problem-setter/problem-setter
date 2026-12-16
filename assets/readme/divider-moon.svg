@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" width="960" height="48" shape-rendering="crispEdges">
+  <style>
+    @media (max-width: 600px) { svg { shape-rendering: geometricPrecision } }
+    @media (prefers-color-scheme: light) { .shine { fill: #7161b1 } }
+  </style>
+  <defs>
+    <linearGradient id="trail">
+      <stop stop-color="#7583cd" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7583cd" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#c0a0f6"/>
+    </linearGradient>
+    <g id="wing">
+      <path shape-rendering="geometricPrecision" fill="url(#trail)" d="M0 23h394v2H0z"/>
+      <path fill="#786abe" d="M322 27h54v2h-54zM382 27h10v2h-10zM396 23h6v2h-6zM406 23h2v2h-2z"/>
+      <path fill="#c0a0f6" d="M416 20h4v2h2v4h-2v2h-4v-2h-2v-4h2zM450 11h3v3h-3zM428 34h3v3h-3z"/>
+      <path fill="#786abe" d="M437 16h2v4h2v2h2v2h4v2h-4v2h-2v2h-2v4h-2v-4h-2v-2h-2v-2h-4v-2h4v-2h2v-2h2z"/>
+      <path class="shine" fill="#ffe0a1" d="M437 14h2v6h2v2h2v1h4v2h-4v1h-2v2h-2v4h-2v-4h-2v-2h-2v-1h-4v-2h4v-1h2v-2h2z"/>
+    </g>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(960 0) scale(-1 1)"/>
+  <g>
+    <path fill="#d88f57" d="M472 8h10v4h-4v4h-2v6h2v4h4v2h4v2h6v-2h4v4h-2v4h-4v2h-4v2h-12v-2h-6v-4h-2v-4h-2V18h2v-4h2v-4h4z"/>
+    <path fill="#ffcf76" d="M472 8h10v2h-4v4h-2v8h2v4h4v2h4v2h6v-2h4v2h-2v4h-4v2h-4v2h-12v-2h-6v-4h-2v-4h-2V18h2v-4h2v-4h4z"/>
+    <path fill="#fff2c4" d="M472 8h10v2h-8v2h-4v4h-2v4h-2v8h-2V18h2v-4h2v-4h4zM478 26h4v2h4v2h6v2h-8v-2h-4v-2h-2z"/>
+    <path fill="#efa659" d="M468 24h4v4h-4zM474 30h2v2h-2zM470 18h2v2h-2zM482 34h4v2h-4z"/>
+    <path fill="#ffdf94" d="M489 6h2v4h2v2h4v2h-4v2h-2v4h-2v-4h-2v-2h-4v-2h4v-2h2z"/>
+    <path fill="#9a8fde" d="M500 20h4v4h-4zM456 10h4v4h-4z"/>
+  </g>
+</svg>
