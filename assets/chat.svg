@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="144" viewBox="0 0 746 144" role="img" aria-label="Neko terminal chat">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: blink 1.2s steps(1, end) infinite; }
+      .eyes { transform-origin: 8px 9px; animation: wink 5.6s ease-in-out infinite; }
+      .arrow { animation: point 5.6s ease-in-out infinite; }
+      @keyframes blink { 55% { opacity: 0; } }
+      @keyframes wink { 0%, 62%, 67%, 100% { transform: scaleY(1); } 64%, 65% { transform: scaleY(.3); } }
+      @keyframes point { 0%, 58%, 75%, 100% { transform: none; } 65%, 68% { transform: translate(4px, -4px); } }
+    }
+  </style>
+  <rect x=".5" y=".5" width="745" height="143" fill="#0e172b" stroke="#354766" rx="6"/>
+  <g transform="translate(26 40) scale(4)" shape-rendering="crispEdges">
+    <path fill="#75f3c6" d="M2 2h1v1h1v1h1v1h6V4h1V3h1V2h1v5h1v5h-1v1h-2v1H4v-1H2v-1H1V7h1z"/>
+    <path class="eyes" fill="#070b18" d="M4 8h2v2H4zM10 8h2v2h-2z"/>
+    <path fill="#070b18" d="M7 10h2v1H7z"/>
+    <path fill="#48bca1" d="M0 10h3v1H0zM13 10h3v1h-3zM4 13h8v1H4z"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" fill="#75f3c6">
+    <text x="116" y="33" font-size="17" fill="#75f3c6">~/edwin/chat</text>
+    <text x="115" y="80" font-size="36" font-weight="bold" fill="#f6f8ff">Chat with Neko</text>
+    <text x="116" y="117" font-size="23" fill="#c7d4ee">Open the chat setup guide</text>
+    <rect class="cursor" x="251" y="19" width="9" height="14" fill="#75f3c6"/>
+    <path class="arrow" fill="#75f3c6" d="M684 52h28v28h-4V60l-25 25-3-3 25-26h-21z"/>
+  </g>
+</svg>

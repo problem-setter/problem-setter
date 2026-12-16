@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="82" height="78" viewBox="0 0 82 78" role="img" aria-label="Filter repositories by HTML5" >
 <title>Filter repositories by HTML5</title>
-<path fill="#474747" d="M4 0h74v2h2v2h2v70h-2v2h-2v2h-74v-2h-2v-2h-2v-70h2v-2h2z"/><path fill="#181818" d="M5 1h72v2h2v2h2v68h-2v2h-2v2h-72v-2h-2v-2h-2v-68h2v-2h2z"/><path fill="#333333" d="M5 1h72v2h2v2h2v64h-2v2h-2v2h-72v-2h-2v-2h-2v-64h2v-2h2z"/><path fill="#101010" d="M5 1h72v2h2v2h2v63h-2v2h-2v2h-72v-2h-2v-2h-2v-63h2v-2h2z"/><g transform="translate(27 11) scale(2)" shape-rendering="crispEdges"><path fill="#f5f5f5" d="M0 0h8v1h-8zM0 1h8v1h-8zM0 2h3v1h-3zM0 3h3v1h-3zM5 3h6v1h-6zM0 4h3v1h-3zM5 4h6v1h-6zM0 5h3v1h-3zM1 6h8v1h-8zM1 7h8v1h-8zM1 8h2v1h-2zM5 8h4v1h-4zM1 9h3v1h-3zM10 9h1v1h-1zM1 10h6v1h-6zM1 11h6v1h-6zM2 12h5v1h-5zM4 13h3v1h-3zM6 14h1v1h-1z"/><path fill="#bfbfbf" d="M8 0h6v1h-6zM8 1h6v1h-6zM11 2h3v1h-3zM11 3h3v1h-3zM11 4h3v1h-3zM11 5h3v1h-3zM11 6h2v1h-2zM11 7h2v1h-2zM11 8h2v1h-2zM11 9h2v1h-2zM7 10h6v1h-6zM7 11h6v1h-6zM7 12h5v1h-5zM7 13h3v1h-3zM7 14h1v1h-1z"/><path fill="#070707" d="M3 2h8v1h-8zM3 3h2v1h-2zM3 4h2v1h-2zM3 5h8v1h-8zM9 6h2v1h-2zM9 7h2v1h-2zM3 8h2v1h-2zM9 8h2v1h-2zM4 9h6v1h-6z"/></g>
-<text x="41" y="61" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" letter-spacing="-0.4" fill="#dfdfdf" text-anchor="middle">HTML5</text>
-
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .cap { animation: press 4.8s ease-in-out 1680ms infinite; }
+    @keyframes press {
+      0%, 16%, 100% { transform: translateY(0); fill: #101a30; }
+      5%, 8% { transform: translateY(4px); fill: #215466; }
+    }
+  }
+</style>
+<path fill="#415678" d="M4 0h74v2h2v2h2v70h-2v2h-2v2h-74v-2h-2v-2h-2v-70h2v-2h2z"/>
+<path fill="#0a1020" d="M5 1h72v2h2v2h2v68h-2v2h-2v2h-72v-2h-2v-2h-2v-68h2v-2h2z"/>
+<g class="cap" fill="#101a30">
+  <path fill="#263c61" d="M5 1h72v2h2v2h2v64h-2v2h-2v2h-72v-2h-2v-2h-2v-64h2v-2h2z"/>
+  <path fill="inherit" d="M5 1h72v2h2v2h2v63h-2v2h-2v2h-72v-2h-2v-2h-2v-63h2v-2h2z"/>
+  <g transform="translate(27 11) scale(2)" shape-rendering="crispEdges"><path fill="#97ffdc" d="M0 0h8v1h-8zM0 1h8v1h-8zM0 2h3v1h-3zM0 3h3v1h-3zM5 3h6v1h-6zM0 4h3v1h-3zM5 4h6v1h-6zM0 5h3v1h-3zM1 6h8v1h-8zM1 7h8v1h-8zM1 8h2v1h-2zM5 8h4v1h-4zM1 9h3v1h-3zM10 9h1v1h-1zM1 10h6v1h-6zM1 11h6v1h-6zM2 12h5v1h-5zM4 13h3v1h-3zM6 14h1v1h-1z"/><path fill="#76bbcc" d="M8 0h6v1h-6zM8 1h6v1h-6zM11 2h3v1h-3zM11 3h3v1h-3zM11 4h3v1h-3zM11 5h3v1h-3zM11 6h2v1h-2zM11 7h2v1h-2zM11 8h2v1h-2zM11 9h2v1h-2zM7 10h6v1h-6zM7 11h6v1h-6zM7 12h5v1h-5zM7 13h3v1h-3zM7 14h1v1h-1z"/><path fill="#081124" d="M3 2h8v1h-8zM3 3h2v1h-2zM3 4h2v1h-2zM3 5h8v1h-8zM9 6h2v1h-2zM9 7h2v1h-2zM3 8h2v1h-2zM9 8h2v1h-2zM4 9h6v1h-6z"/></g>
+  <text x="41" y="61" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" letter-spacing="-0.4" fill="#d7e4fa" text-anchor="middle">HTML5</text>
+</g>
 </svg>

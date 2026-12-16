@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="80" viewBox="0 0 370 80" role="img" aria-label="All repositories — @problem-setter">
+  <title>All repositories — @problem-setter</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .arrow { animation: point 5.6s ease-in-out 3000ms infinite; }
+      @keyframes point {
+        0%, 16%, 100% { transform: none; fill: #75f3c6; }
+        6%, 9% { transform: translate(3px, -3px); fill: white; }
+      }
+    }
+  </style>
+  <path fill="#0e172b" stroke="#344864" d="M6 .5H364V3.5H367V6.5H369.5V73.5H367v3H364v3H6v-3H3v-3H.5V6.5H3v-3H6Z"/>
+  <g transform="translate(14 20) scale(2.5)" shape-rendering="crispEdges">
+    <path fill="#8df8d7" d="M2 2h1v1h1v1h1v1h6V4h1V3h1V2h1v5h1v5h-1v1h-2v1H4v-1H2v-1H1V7h1z"/>
+    <path fill="#0d1c34" d="M4 8h2v2H4zM10 8h2v2h-2zM7 10h2v1H7z"/>
+    <path fill="#60b9ba" d="M0 10h3v1H0zM13 10h3v1h-3zM4 13h8v1H4z"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+    <text x="66" y="35" font-size="15" font-weight="700" letter-spacing="-.3" fill="#f4f6ff">All repositories</text>
+    <text x="66" y="57" font-size="13" fill="#bdcbe5">@problem-setter</text>
+  </g>
+  <g transform="translate(341 47)">
+    <path class="arrow" fill="#75f3c6" d="M2 0h10v10h-2V4H8V2H2zM6 4h2v2H6zM4 6h2v2H4zM2 8h2v2H2zM0 10h2v2H0zM8 2h2v2H8z"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="80" viewBox="0 0 370 80" role="img" aria-label="big-data — Python · 25 Jun 2026">
+  <title>big-data — Python · 25 Jun 2026</title>
+  <path fill="#0e172b" stroke="#344864" d="M6 .5H364V3.5H367V6.5H369.5V73.5H367v3H364v3H6v-3H3v-3H.5V6.5H3v-3H6Z"/>
+  <g transform="translate(14 20) scale(2.5)" shape-rendering="crispEdges">
+    <path fill="#60b9ba" d="M2 3h12v10h-1v1h-2v1H5v-1H3v-1H2z"/>
+    <path fill="#8df8d7" d="M5 1h6v1h2v1h1v1h-1v1h-2v1H5V5H3V4H2V3h1V2h2zM3 6h2v7H3z"/>
+    <path fill="#0d1c34" d="M2 5h1v1h2v1h6V6h2V5h1v1h-1v1h-2v1H5V7H3V6H2zM2 9h1v1h2v1h6v-1h2V9h1v1h-1v1h-2v1H5v-1H3v-1H2z"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+    <text x="66" y="35" font-size="15" font-weight="700" letter-spacing="-.3" fill="#f4f6ff">big-data</text>
+    <text x="66" y="57" font-size="13" fill="#bdcbe5">Python · 25 Jun 2026</text>
+  </g>
+  <g transform="translate(341 47)">
+    <path class="arrow" fill="#75f3c6" d="M2 0h10v10h-2V4H8V2H2zM6 4h2v2H6zM4 6h2v2H4zM2 8h2v2H2zM0 10h2v2H0zM8 2h2v2H8z"/>
+  </g>
+</svg>

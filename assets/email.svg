@@ -1,7 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="103" height="36" viewBox="0 0 103 36" role="img" aria-label="Email" >
 <title>Email</title>
-<path fill="#fff" d="M4 0h95v2h2v2h2v28h-2v2h-2v2h-95v-2h-2v-2h-2v-28h2v-2h2z"/><path fill="#e8e8e8" d="M5 1h93v2h2v2h2v26h-2v2h-2v2h-93v-2h-2v-2h-2v-26h2v-2h2z"/><g transform="translate(11 13) scale(1)" shape-rendering="crispEdges"><path fill="#090909" d="M1 0h12v1h-12zM0 1h2v1h-2zM12 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM9 4h1v1h-1zM13 4h1v1h-1zM0 5h1v1h-1zM5 5h4v1h-4zM13 5h1v1h-1zM0 6h1v1h-1zM13 6h1v1h-1zM0 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM13 8h1v1h-1zM1 9h12v1h-12z"/></g>
-<text x="33" y="23" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#090909" text-anchor="start">Email</text>
-<g transform="translate(85 12) scale(1)" shape-rendering="crispEdges"><path fill="#444" d="M2 0h5v1h-5zM5 1h2v1h-2zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1z"/></g>
-
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .rim, .face, .icon, .arrow {
+      animation: highlight 5.6s ease-in-out 1280ms infinite;
+    }
+    .face { animation-name: light; }
+    .icon { animation-name: lift; }
+    .arrow { animation-name: point; }
+    @keyframes highlight { 6%, 9% { fill: #e3fff7; } 17%, 100% { fill: #b5ffe6; } }
+    @keyframes light { 6%, 9% { fill: #b5ffe6; } 17%, 100% { fill: #75f3c6; } }
+    @keyframes lift { 6%, 9% { transform: translateY(-2px); } 17%, 100% { transform: none; } }
+    @keyframes point {
+      6%, 9% { transform: translate(3px, -3px); fill: #000; }
+      17%, 100% { transform: none; fill: #135059; }
+    }
+  }
+</style>
+<path class="rim" fill="#b5ffe6" d="M4 0h95v2h2v2h2v28h-2v2h-2v2h-95v-2h-2v-2h-2v-28h2v-2h2z"/>
+<path class="face" fill="#75f3c6" d="M5 1h93v2h2v2h2v26h-2v2h-2v2h-93v-2h-2v-2h-2v-26h2v-2h2z"/>
+<g transform="translate(11 13) scale(1)" shape-rendering="crispEdges"><path class="icon" fill="#071723" d="M1 0h12v1h-12zM0 1h2v1h-2zM12 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM9 4h1v1h-1zM13 4h1v1h-1zM0 5h1v1h-1zM5 5h4v1h-4zM13 5h1v1h-1zM0 6h1v1h-1zM13 6h1v1h-1zM0 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM13 8h1v1h-1zM1 9h12v1h-12z"/></g>
+<text x="33" y="23" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#071723" text-anchor="start">Email</text>
+<g transform="translate(85 12) scale(1)" shape-rendering="crispEdges"><path class="arrow" fill="#135059" d="M2 0h5v1h-5zM5 1h2v1h-2zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1z"/></g>
 </svg>

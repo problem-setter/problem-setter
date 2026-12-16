@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="80" viewBox="0 0 370 80" role="img" aria-label="belajar — 19 Feb 2026">
+  <title>belajar — 19 Feb 2026</title>
+  <path fill="#0e172b" stroke="#344864" d="M6 .5H364V3.5H367V6.5H369.5V73.5H367v3H364v3H6v-3H3v-3H.5V6.5H3v-3H6Z"/>
+  <g transform="translate(14 20) scale(2.5)" shape-rendering="crispEdges">
+    <path fill="#60b9ba" d="M0 4h16v9H9v1H7v-1H0z"/>
+    <path fill="#8df8d7" d="M1 2h5v1h1v1h2V3h1V2h5v9h-5v1H6v-1H1z"/>
+    <path fill="#235972" d="M7 4h2v8H7zM2 5h4v1H2zM2 7h3v1H2zM10 5h4v1h-4zM10 7h4v1h-4z"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+    <text x="66" y="35" font-size="15" font-weight="700" letter-spacing="-.3" fill="#f4f6ff">belajar</text>
+    <text x="66" y="57" font-size="13" fill="#bdcbe5">19 Feb 2026</text>
+  </g>
+  <g transform="translate(341 47)">
+    <path class="arrow" fill="#75f3c6" d="M2 0h10v10h-2V4H8V2H2zM6 4h2v2H6zM4 6h2v2H4zM2 8h2v2H2zM0 10h2v2H0zM8 2h2v2H8z"/>
+  </g>
+</svg>

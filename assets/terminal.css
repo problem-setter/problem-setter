@@ -1,0 +1,92 @@
+#terminal {
+  --soft: #b9b9b9;
+  --line: #363636;
+  color-scheme: dark;
+  margin: 32px auto 0;
+  scroll-margin-top: 20px;
+  max-width: 748px;
+  background: #0b0b0b;
+  color: #f7f7f7;
+  border: 1px solid #474747;
+  border-radius: 6px;
+  font: 14px/1.55 ui-monospace, "Liberation Mono", Consolas, monospace;
+}
+#terminal header, #welcome, #shortcuts, #ask {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#terminal header {
+  padding: 6px 14px;
+  background: #191919;
+  border-bottom: 1px solid var(--line);
+  border-radius: 5px 5px 0 0;
+  flex-wrap: wrap;
+}
+#terminal header span:first-child { margin-right: auto; font-weight: 700; }
+#mode { color: var(--soft); font-size: 12px; }
+#mode::before { content: "▪ "; }
+#terminal button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  padding: 6px;
+}
+#terminal button:not(:disabled):hover { text-decoration: underline; }
+#terminal button:disabled { opacity: .55; cursor: wait; }
+#terminal :focus-visible { outline: 2px solid white; outline-offset: -2px; }
+#transcript {
+  max-height: min(46vh, 365px);
+  padding: 22px 18px;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  scrollbar-color: #555 transparent;
+}
+#welcome { gap: 18px; color: var(--soft); }
+#welcome strong { color: #fff; font-size: 17px; }
+#terminal picture { margin: 0; flex: 0 0 174px; }
+#terminal picture img { image-rendering: pixelated; }
+#messages > div { margin-top: 16px; white-space: pre-wrap; }
+#messages strong { color: var(--soft); }
+#messages .guest { color: #bcbcbc; }
+#messages a { color: white; text-underline-offset: 3px; }
+#shortcuts { gap: 6px; padding: 0 18px 15px; flex-wrap: wrap; }
+#shortcuts button {
+  font-size: 13px;
+  padding: 5px 9px;
+  border-radius: 3px;
+  background: #1c1c1c;
+  color: #dedede;
+}
+#shortcuts button:hover { background: #303030; }
+#ask { margin: 0; border-top: 1px solid var(--line); padding: 12px 18px; }
+#ask label { font-weight: 700; }
+#question {
+  flex: 1; min-width: 0; font: inherit; font-size: 16px;
+  padding: 6px 2px; background: transparent; color: white; border: 0;
+}
+#question::placeholder { font-size: 14px; color: #aaa; }
+#terminal #question:focus { outline: 0; }
+#ask:focus-within { border-color: #aaa; }
+#ask button { background: #ededed; color: #101010; font-weight: bold; padding: 8px 12px; border-radius: 3px; }
+#ask button:focus-visible { outline-color: #111; }
+@media (max-width: 560px) {
+  #terminal header { gap: 4px 8px; font-size: 12px; padding: 5px 9px; }
+  #welcome { flex-direction: column; align-items: flex-start; gap: 10px; }
+  #terminal picture { flex: auto; }
+  #shortcuts { display: grid; grid-template-columns: repeat(3, 1fr); padding: 0 12px 12px; }
+  #transcript { padding: 16px 12px; }
+  #ask { gap: 6px; padding: 10px; }
+  #ask label { font-size: 0; }
+  #ask label::after { content: "$"; font-size: 16px; }
+  #ask button { padding: 8px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #terminal button { transition: transform 140ms ease-out, background-color 140ms ease-out; }
+  #terminal button:enabled:is(:hover, :focus-visible) { transform: translateY(-2px); }
+  #terminal button:enabled:active { transform: translateY(1px); transition-duration: 80ms; }
+  #messages > div { animation: arrive 150ms ease-out; }
+  @keyframes arrive { from { opacity: .3; transform: translateY(3px); } }
+}
