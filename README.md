@@ -1,3 +1,8 @@
+<h3 align="center">Hi, I’m Edwin Hermili 👋</h3>
+<p align="center">
+  I’m an Informatics student interested in web development and the Internet of Things.
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/static/rooftop.svg">
@@ -13,30 +18,30 @@
   <a href="mailto:edwinhermili@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/email.svg"><img src="./assets/email.svg" alt="Email Edwin at edwinhermili@gmail.com"></picture></a>
 </p>
 
-I’m **Edwin Hermili**, an Informatics student. I build campus websites and tinker with IoT devices.
+I build campus websites and tinker with IoT devices. I’m currently working on the **Informatics Academic Center** website and **Luco**, an Informatics chatbot. Both projects have me thinking about how to make academic information easier for students to find.
 
-### <img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp; Now building
+I also love seeing code do something in the physical world. That’s what drew me to projects like my smart door lock prototype and the smart agriculture system I’m working on now.
+
+<hr>
+
+### <img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp; Projects in progress
 
 <p align="center">
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/static/cerasus.svg"><img src="./assets/readme/cerasus.svg" width="370" alt="HMIF Cerasus — Landing page"></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/static/luco.svg"><img src="./assets/readme/luco.svg" width="370" alt="Luco — Informatics chatbot model"></picture>
 </p>
 
-<details>
-<summary><code>ls -a</code> &nbsp; 5 more projects in progress</summary>
+| Project | What I’m building |
+| :--- | :--- |
+| **HMIF Cerasus** | Landing page |
+| **Luco** | Informatics chatbot model |
+| **Informatics Academic Center** | Academic information website |
+| **UPC** | Website |
+| **HMIF** | Website and companion app |
+| **Smart personal assistant** | IoT device for everyday tasks |
+| **Smart agriculture** | IoT system for farming |
 
-**Websites & apps**
-
-- Informatics Academic Center website
-- UPC website
-- HMIF website and app
-
-**Internet of Things**
-
-- Smart personal assistant
-- Smart agriculture system
-
-</details>
+<hr>
 
 ### <img src="./assets/readme/folder.svg" width="24" align="middle" alt=""> &nbsp; Public projects
 
@@ -50,6 +55,8 @@ I’m **Edwin Hermili**, an Informatics student. I build campus websites and tin
   <a href="https://github.com/problem-setter?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/static/all.svg"><img src="./assets/projects/all.svg" width="370" alt="All repositories — @problem-setter"></picture></a>
 </p>
 <!-- public-projects:end -->
+
+<hr>
 
 ### <img src="./assets/stack.svg" width="24" align="middle" alt=""> &nbsp; Tech stack
 
@@ -69,6 +76,8 @@ Select a key to browse my public repositories by language.
   <a href="https://github.com/problem-setter?tab=repositories&amp;language=css"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/key-css.svg"><img src="./assets/key-css.svg" width="78" alt="CSS3"></picture></a>
 </p>
 
----
+<hr>
 
-<a href="./CHAT.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/static/chat.svg"><img src="./assets/chat.svg" width="100%" alt="Chat with Neko — Open the guide to run Edwin’s portfolio chat."></picture></a>
+<p align="center">
+  <em>“Build something small enough to finish and useful enough to keep improving.”</em>
+</p>
